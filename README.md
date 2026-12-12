@@ -19,7 +19,7 @@ Las ventanas ya están armadas: tú solo programas el botón.
 | Archivo | Qué hay que hacer |
 |---|---|
 | `Ejercicio01.java` | La tabla de multiplicar del 1 al 12 de un número. |
-| `Ejercicio02.java` | Reto: la tabla de precios de la Caja Rosita, de 1 a 12 cuadernos. |
+| `Ejercicio02.java` | Reto: la lista de cuadernos de Doña Rosa, con cantidad total y precio total. |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 
@@ -33,6 +33,6 @@ Cada archivo trae el enunciado arriba y el botón con la plantilla:
 // Salida de resultados
 ```
 
-El botón **Borrar** ya está hecho. En el Ejercicio 02 también vienen hechos los métodos `obtenerPrecio` y `calcularDescuento`.
+El botón **Borrar** ya está hecho.
 
 Este repositorio es **de solo lectura**: clónalo y trabaja en tu PC.

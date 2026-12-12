@@ -3,31 +3,28 @@ package www.cibertec;
 import java.awt.Font;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
-import javax.swing.DefaultComboBoxModel;
 import javax.swing.JButton;
-import javax.swing.JComboBox;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
+import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 02 · Reto alumno · Caso Rosita: tabla de precios
-// Doña Rosa vende cuadernos: Standford S/ 6.50 · Alpha S/ 5.00 · Justus S/ 4.50 · Loro S/ 3.50.
-// Para la marca elegida, muestra en el textArea el importe a pagar de 1 a 12 cuadernos:
-//   - Importe compra = precio x cantidad.
-//   - Con 12 cuadernos se aplica el descuento del 10%.
-// Usa un for y los métodos obtenerPrecio y calcularDescuento (ya vienen abajo, de la Semana 4).
-// ¡Hazlo como la tabla de multiplicar!
-// La ventana ya está armada: solo programa el botón Tabla.
+// Ejercicio 02 · Reto alumno · Caso Rosita: la lista de cuadernos
+// Doña Rosa vende cuadernos a S/ 5. Ingresa cuántos lleva el cliente. Con un for:
+//   - Imprime una línea por cada cuaderno.
+//   - Al final: cantidad total (contador).
+//   - Al final: precio total (acumulador).
+// ¡Hazlo como la tabla de multiplicar! La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
-	private JLabel lblMarca;
-	private JComboBox<String> cboMarca;
-	private JButton btnTabla;
+	private JLabel lblCantidad;
+	private JTextField txtCantidad;
+	private JButton btnProcesar;
 	private JButton btnBorrar;
 	private JScrollPane scrollPane;
 	private JTextArea textArea;
@@ -57,19 +54,19 @@ public class Ejercicio02 extends JFrame implements ActionListener {
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
 
-		lblMarca = new JLabel("Marca");
-		lblMarca.setBounds(10, 14, 80, 23);
-		contentPane.add(lblMarca);
+		lblCantidad = new JLabel("Cantidad");
+		lblCantidad.setBounds(10, 14, 80, 23);
+		contentPane.add(lblCantidad);
 
-		cboMarca = new JComboBox<String>();
-		cboMarca.setModel(new DefaultComboBoxModel<String>(new String[] {"Standford", "Alpha", "Justus", "Loro"}));
-		cboMarca.setBounds(95, 14, 120, 23);
-		contentPane.add(cboMarca);
+		txtCantidad = new JTextField();
+		txtCantidad.setBounds(95, 14, 120, 23);
+		contentPane.add(txtCantidad);
+		txtCantidad.setColumns(10);
 
-		btnTabla = new JButton("Tabla");
-		btnTabla.addActionListener(this);
-		btnTabla.setBounds(270, 12, 120, 25);
-		contentPane.add(btnTabla);
+		btnProcesar = new JButton("Procesar");
+		btnProcesar.addActionListener(this);
+		btnProcesar.setBounds(270, 12, 120, 25);
+		contentPane.add(btnProcesar);
 
 		btnBorrar = new JButton("Borrar");
 		btnBorrar.addActionListener(this);
@@ -86,15 +83,15 @@ public class Ejercicio02 extends JFrame implements ActionListener {
 	}
 
 	public void actionPerformed(ActionEvent e) {
-		if (e.getSource() == btnTabla) {
-			actionPerformedBtnTabla(e);
+		if (e.getSource() == btnProcesar) {
+			actionPerformedBtnProcesar(e);
 		}
 		if (e.getSource() == btnBorrar) {
 			actionPerformedBtnBorrar(e);
 		}
 	}
 
-	protected void actionPerformedBtnTabla(ActionEvent e) {
+	protected void actionPerformedBtnProcesar(ActionEvent e) {
 		// Declaración de variables
 
 		// Entrada de datos
@@ -106,31 +103,8 @@ public class Ejercicio02 extends JFrame implements ActionListener {
 	}
 
 	protected void actionPerformedBtnBorrar(ActionEvent e) {
-		cboMarca.setSelectedIndex(0);
+		txtCantidad.setText("");
 		textArea.setText("");
-	}
-
-	// Métodos de la Semana 4 (ya hechos): úsalos en el botón Tabla
-
-	// Devuelve el precio de la marca: 0 Standford, 1 Alpha, 2 Justus, 3 Loro
-	double obtenerPrecio(int marca) {
-		switch (marca) {
-		case 0:
-			return 6.50;
-		case 1:
-			return 5.00;
-		case 2:
-			return 4.50;
-		default:
-			return 3.50;
-		}
-	}
-
-	// Devuelve el descuento: 10% del importe si lleva 12 cuadernos o más
-	double calcularDescuento(double importeCompra, int cantidad) {
-		if (cantidad >= 12) {
-			return importeCompra * 0.10;
-		}
-		return 0;
+		txtCantidad.requestFocus();
 	}
 }
