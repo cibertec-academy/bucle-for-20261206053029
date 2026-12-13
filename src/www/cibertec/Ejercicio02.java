@@ -12,12 +12,12 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 02 · Reto alumno · Caso Rosita: la lista de cuadernos
-// Doña Rosa vende cuadernos a S/ 5. Ingresa cuántos lleva el cliente. Con un for:
+// Ejercicio 02 · Reto alumno · Caso Rosita: la tabla de precios
+// Cada cuaderno cuesta S/ 5. Ingresa una cantidad y muestra la tabla de precios desde 1 hasta esa cantidad (1 x 5 = 5, 2 x 5 = 10 ...). Con un for:
 //   - Imprime una línea por cada cuaderno.
-//   - Al final: cantidad total (contador).
-//   - Al final: precio total (acumulador).
-// ¡Hazlo como la tabla de multiplicar! La ventana ya está armada: solo programa el botón Procesar.
+//   - Al final: ¿cuántos cuadernos son? (contador).
+//   - ¿Cuánto es el total a pagar? (acumulador).
+// ¡Como la tabla, pero llega hasta la cantidad que escribas! La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;

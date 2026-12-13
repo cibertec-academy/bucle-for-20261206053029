@@ -19,7 +19,7 @@ Las ventanas ya están armadas: tú solo programas el botón.
 | Archivo | Qué hay que hacer |
 |---|---|
 | `Ejercicio01.java` | La tabla de multiplicar del 1 al 12 de un número. |
-| `Ejercicio02.java` | Reto: la lista de cuadernos de Doña Rosa, con cantidad total y precio total. |
+| `Ejercicio02.java` | Reto: la tabla de precios de los cuadernos de Doña Rosa (S/ 5), con cantidad de cuadernos y total a pagar. |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 
