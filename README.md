@@ -18,8 +18,8 @@ Las ventanas ya están armadas: tú solo programas el botón.
 
 | Archivo | Qué hay que hacer |
 |---|---|
-| `Ejercicio01.java` | La tabla de multiplicar del 1 al 12 de un número. |
-| `Ejercicio02.java` | Reto: los números del 1 hasta una cantidad; cuántos de esos números son pares y la suma de todos ellos. |
+| `Ejercicio01.java` | Turnos en la panadería: cada 3.er turno gana un pan de regalo; contar regalos y sumar panes. |
+| `Ejercicio02.java` | Reto: los forros de regalo de Doña Rosa; cada 4.º cuaderno lleva un forro; contar forros y sumar el total a pagar. |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 

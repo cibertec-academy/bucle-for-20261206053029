@@ -12,13 +12,13 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 02 · Reto alumno · Caso Rosita: los números pares
-// Doña Rosa numera sus cuadernos. Ingresa una cantidad y muestra los números del 1 hasta esa cantidad. Con un for:
-//   - Imprime cada número.
-//   - Al final, muestra cuántos de esos números son pares (contador).
-//   - Muestra la suma de todos esos números (acumulador).
-// Ejemplo con 5: salen 1, 2, 3, 4, 5. Pares: 2 (el 2 y el 4). Suma: 1+2+3+4+5 = 15.
-// Un número es par si i % 2 == 0. La ventana ya está armada: solo programa el botón Procesar.
+// Ejercicio 02 · Reto alumno · Caso Rosita: los forros de regalo
+// Cada cuaderno cuesta S/ 5. Ingresa cuántos cuadernos lleva el cliente. Con un for:
+//   - Imprime cada cuaderno.
+//   - Cada 4.º cuaderno lleva un forro de regalo: cuenta los forros (contador).
+//   - Suma S/ 5 por cuaderno: total a pagar (acumulador).
+// Ejemplo con 8: regalos en el 4 y el 8. Forros de regalo : 2 y Total a pagar : 40.
+// Es cada 4.º si i % 4 == 0. La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;

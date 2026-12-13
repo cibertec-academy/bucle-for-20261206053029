@@ -12,13 +12,13 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 01 · La tabla de multiplicar
-// Dado un número, mostrar en el textArea su tabla de multiplicar del 1 al 12:
-//   7 x 1 = 7
-//   7 x 2 = 14
-//   ...
-//   7 x 12 = 84
-// Usa un for. La ventana ya está armada: solo programa el botón Procesar.
+// Ejercicio 01 · Turnos en la panadería
+// Ingresa cuántos clientes hay en la cola (casilla Número). Con un for:
+//   - Imprime cada turno.
+//   - Cada 3.er turno gana un pan de regalo: ¿cuántos regalos hubo? (contador).
+//   - Cada cliente compra 5 panes: ¿cuántos panes se vendieron? (acumulador).
+// Ejemplo con 6: Turno 1, Turno 2, Turno 3 - ¡pan de regalo! ... Regalos : 2 y Panes vendidos : 30.
+// La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio01 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;
