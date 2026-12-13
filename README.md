@@ -19,7 +19,7 @@ Las ventanas ya están armadas: tú solo programas el botón.
 | Archivo | Qué hay que hacer |
 |---|---|
 | `Ejercicio01.java` | La tabla de multiplicar del 1 al 12 de un número. |
-| `Ejercicio02.java` | Reto: los números del 1 hasta una cantidad; cuántos son pares y cuánto suman todos. |
+| `Ejercicio02.java` | Reto: los números del 1 hasta una cantidad; cuántos de esos números son pares y la suma de todos ellos. |
 
 Cada archivo trae el enunciado arriba y el botón con la plantilla:
 

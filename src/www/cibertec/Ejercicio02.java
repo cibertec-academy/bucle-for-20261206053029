@@ -15,8 +15,9 @@ import javax.swing.border.EmptyBorder;
 // Ejercicio 02 · Reto alumno · Caso Rosita: los números pares
 // Doña Rosa numera sus cuadernos. Ingresa una cantidad y muestra los números del 1 hasta esa cantidad. Con un for:
 //   - Imprime cada número.
-//   - Al final: ¿cuántos son pares? (contador).
-//   - ¿Cuánto suman todos? (acumulador).
+//   - Al final, muestra cuántos de esos números son pares (contador).
+//   - Muestra la suma de todos esos números (acumulador).
+// Ejemplo con 5: salen 1, 2, 3, 4, 5. Pares: 2 (el 2 y el 4). Suma: 1+2+3+4+5 = 15.
 // Un número es par si i % 2 == 0. La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
