@@ -12,12 +12,12 @@ import javax.swing.JTextArea;
 import javax.swing.JTextField;
 import javax.swing.border.EmptyBorder;
 
-// Ejercicio 02 · Reto alumno · Caso Rosita: la tabla de precios
-// Cada cuaderno cuesta S/ 5. Ingresa una cantidad y muestra la tabla de precios desde 1 hasta esa cantidad (1 x 5 = 5, 2 x 5 = 10 ...). Con un for:
-//   - Imprime una línea por cada cuaderno.
-//   - Al final: ¿cuántos cuadernos son? (contador).
-//   - ¿Cuánto es el total a pagar? (acumulador).
-// ¡Como la tabla, pero llega hasta la cantidad que escribas! La ventana ya está armada: solo programa el botón Procesar.
+// Ejercicio 02 · Reto alumno · Caso Rosita: los números pares
+// Doña Rosa numera sus cuadernos. Ingresa una cantidad y muestra los números del 1 hasta esa cantidad. Con un for:
+//   - Imprime cada número.
+//   - Al final: ¿cuántos son pares? (contador).
+//   - ¿Cuánto suman todos? (acumulador).
+// Un número es par si i % 2 == 0. La ventana ya está armada: solo programa el botón Procesar.
 public class Ejercicio02 extends JFrame implements ActionListener {
 
 	private static final long serialVersionUID = 1L;
